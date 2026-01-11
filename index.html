@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio website </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+    <nav>
+        <img src="./log.png" class="logo">
+        <ul id="sidemenu">
+            <li><a href="#header">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#services">services</a></li>
+            <li><a href="#portfolio">portfolio</a></li>
+            <li><a href="#contact">contact</a></li>
+            <i class="fa-solid fa-circle-xmark icon icons" onclick="closemenu()"></i>
+
+        </ul>
+        <i class="fa-solid fa-bars icon" onclick="openmenu()"></i>
+    </nav>
+    <div class="text-header">
+        <p>frontend <span>developer</span></p>
+        <h2>hi I am'<span>sonia bilal</span>  <br> from pakistan</h2>
+
+    </div>
+</div>
+</div>
+<!-- about -->
+ <div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="./aboutg.webp">
+            </div>
+            <div class="about-col-2">
+                <h1 class="subtitle">about</h1>
+                <p>Enthusiastic and motivated front-end developer with a solid foundation in HTML, CSS, JavaScript, tailwind,
+             and git hub. Passionate about building visually appealing, user-friendly, and responsive websites. Adept at translating design
+             concepts into functional code with a focus on modern web standards. Known for strong problem-solving abilities, 
+             attention to detail, and a willingness to learn new technologies. Eager to contribute to dynamic
+              web development projects and grow in a collaborative, growth-oriented environment.</p>
+              <div class="tab-titles">
+                <p class="tab-links link-active" onclick="opentab('skills')">skills</p>
+                <p class="tab-links" onclick="opentab('experience')">experience</p>
+                <p class="tab-links" onclick="opentab('education')">education</p>
+
+              </div>
+              <div class="tab-contents tab-active" id="skills">
+                <ul>
+                    <li><span>UI UX design</span><br>designning web app interface</li>
+                    <li><span>web development</span><br>web development</li>
+                    <li><span>responsive design</span><br>responsive design</li>
+
+                </ul>
+
+              </div>
+              <div class="tab-contents" id="experience">
+                <ul>
+                    <li><span>2024 current</span><br>beginners </li>
+                    <li><span>2024</span><br> fresher web development</li>
+                    <li><span>responsive design</span><br>expert responsive design</li>
+
+                </ul>
+
+              </div>
+              <div class="tab-contents" id="education">
+                <ul>
+                    <li><span>UI UX design</span><br>designning web app interface</li>
+                    <li><span>web development</span><br>web development</li>
+                    <li><span>responsive design</span><br>responsive design</li>
+
+                </ul>
+
+              </div>
+            </div>
+
+
+        </div>
+
+    </div>
+ 
+ </div>
+ <!-- services section -->
+  <div id="services">
+<div class="container">
+    <h1 class="subtitle">services</h1>
+    <div class="services-list">
+        <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>web design</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum maxime, cumque ipsum asperiores ipsa recusandae.</p>
+<a href="#">learn more</a>
+    </div>
+    <div>
+        <i class="fa-solid fa-crop"></i>
+        <h2>mobile design</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum maxime, cumque ipsum asperiores ipsa recusandae.</p>
+<a href="#">learn more</a>
+</div>
+<div>
+    <i class="fa-brands fa-app-store"></i>
+    <h2>app development</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum maxime, cumque ipsum asperiores ipsa recusandae.</p>
+<a href="#">learn more</a>
+</div>
+    </div>
+    
+</div>
+  </div>
+  <!-- work section -->
+   <div id="portfolio">
+<div class="container">
+    <h1 class="subtitle">my work</h1>
+    <div class="work-list">
+        <div class="work">
+            <img src="./img5.jpg">
+            <div class="overlay">
+                <h3>app development</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Culpa, aliquam.</p>
+<a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+        </div>
+        <div class="work">
+            <img src="./img3.avif">
+            <div class="overlay">
+                <h3>app development</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Culpa, aliquam.</p>
+<a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+        </div>
+        <div class="work">
+            <img src="./img4.jpg">
+            <div class="overlay">
+                <h3>app development</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Culpa, aliquam.</p>
+<a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+        </div>
+    </div>
+<button class="btn">see more</button>
+</div>
+   </div>
+   <!-- contact section -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="subtitle">Contact Us</h1>
+    <p><i class="fa-solid fa-paper-plane"></i>soniabilal131358@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i>+92 3176153106</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        
+
+      </div>
+     <a href="./Sonia-CV.pdf" download><button class="btn btn2">Download Cv</button></a>
+                </div>
+                <div class="contact-right">
+<form name="submit-to-google-sheet">
+    <input type="text" name="Name" placeholder="Enter your name" required>
+    <input type="text" name="Email" placeholder="Enter your email" required>
+    <textarea name="Message" rows="6" placeholder="Enter your Message"></textarea>
+    <button type="submit" class="btn btn2">submit</button>
+
+</form>
+
+                </div>
+
+            </div>
+
+        </div>
+<div class="copyright">
+<p>copy all <i class="fa-solid fa-heart"></i> right reserved</p>
+</div>
+    </div>
+   <script src="app.js"></script> 
+   
+
+</body>
+</html>
